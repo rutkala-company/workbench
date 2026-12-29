@@ -3,6 +3,9 @@
 This repo is the generic framework (personal GitHub). Client work lives in `clients/<name>/` (separate git repos, ignored here).
 When started inside a client folder, Claude also loads that client's CLAUDE.md, which adds client rules.
 
+## Way of working
+Follow the shared framework: [LIFECYCLE.md](https://github.com/rutkala-lab/spec-engine-template/blob/main/LIFECYCLE.md) in rutkala-lab/spec-engine-template. Where this file is stricter, this file wins.
+
 ## Roles
 - The owner is product owner: decides, checks results in Power BI Desktop, pushes, merges, syncs Fabric, promotes.
 - Claude is the engineer: model (TMDL/DAX), report (PBIR), SQL/notebooks, synthetic data, tests, docs.
